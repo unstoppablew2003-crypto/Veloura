@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover the Secret to Flawless Glass Skin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #d6336c;
+            --primary-hover: #a61e4d;
+            --bg-light: #fff0f6;
+            --text-dark: #212529;
+            --text-muted: #868e96;
+            --white: #ffffff;
+            --gold: #fcc419;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: #f8f9fa; color: var(--text-dark); line-height: 1.6; }
+        img { max-width: 100%; height: auto; border-radius: 8px; }
+        .container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Typography */
+        h1, h2, h3 { font-weight: 800; margin-bottom: 15px; color: var(--primary); }
+        p { margin-bottom: 15px; font-size: 1.1rem; }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(135deg, var(--bg-light), #ffffff); padding: 60px 0 40px; text-align: center; border-bottom: 3px solid var(--primary); }
+        .hero h1 { font-size: 2.2rem; color: var(--text-dark); }
+        .hero h1 span { color: var(--primary); }
+        .hero p.subtitle { font-size: 1.1rem; color: var(--text-muted); max-width: 600px; margin: 0 auto 20px; }
+        .hero-img { margin: 20px 0; box-shadow: 0 10px 30px rgba(214, 51, 108, 0.15); }
+
+        /* Buttons */
+        .cta-btn {
+            display: inline-block; background-color: var(--primary); color: var(--white);
+            padding: 18px 35px; font-size: 1.2rem; font-weight: 700; text-decoration: none;
+            border-radius: 50px; box-shadow: 0 5px 15px rgba(214, 51, 108, 0.4);
+            transition: all 0.3s ease; animation: pulse 2s infinite; text-align: center;
+            width: 100%; max-width: 450px; border: none; cursor: pointer; margin-top: 10px;
+        }
+        .cta-btn:hover { background-color: var(--primary-hover); transform: translateY(-3px); }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+            100% { transform: scale(1); }
+        }
+
+        /* Urgency Banner */
+        .urgency { background-color: #ffe3e3; color: #e03131; padding: 10px; text-align: center; font-weight: bold; border-radius: 8px; margin: 20px auto; border: 1px dashed #e03131; max-width: 500px;}
+        .timer { font-size: 1.5rem; letter-spacing: 2px; }
+
+        /* Benefits Section */
+        .benefits { padding: 50px 0; background-color: var(--white); }
+        .benefit-item { display: flex; align-items: flex-start; margin-bottom: 20px; background: var(--bg-light); padding: 15px; border-radius: 8px; }
+        .benefit-icon { font-size: 1.5rem; margin-right: 15px; color: var(--primary); }
+
+        /* Testimonials */
+        .testimonials { padding: 50px 0; background-color: var(--bg-light); text-align: center; }
+        .review-card { background: var(--white); padding: 20px; border-radius: 10px; margin-bottom: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); text-align: left; }
+        .stars { color: var(--gold); margin-bottom: 10px; }
+        .reviewer { font-weight: bold; margin-top: 10px; color: var(--primary); }
+
+        /* FAQ */
+        .faq { padding: 50px 0; background-color: var(--white); }
+        .faq-item { margin-bottom: 15px; border: 1px solid #f1f3f5; border-radius: 5px; }
+        .faq-question { padding: 15px; background: var(--bg-light); cursor: pointer; font-weight: bold; display: flex; justify-content: space-between; }
+        .faq-answer { padding: 15px; display: none; color: #495057; }
+
+        /* Footer */
+        footer { text-align: center; padding: 20px; font-size: 0.9rem; background: #343a40; color: #ced4da; }
+        footer a { color: #ced4da; text-decoration: underline; margin: 0 5px; }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.8rem; }
+            .cta-btn { font-size: 1.1rem; padding: 15px 20px; }
+            .benefit-item { flex-direction: column; text-align: center; align-items: center; }
+            .benefit-icon { margin-right: 0; margin-bottom: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section (Attention & Interest) -->
+    <header class="hero">
+        <div class="container">
+            <h1>Tired of Products That Don't Work? <br><span>Discover the Ultimate Solution for Glass Skin!</span></h1>
+            <p class="subtitle">The secret top beauty salons have been hiding is now yours. Get rid of dark spots, acne, and signs of fatigue in just 14 days.</p>
+            
+            <!-- Replace with your product image link -->
+            <img src="https://via.placeholder.com/600x400/ffb8cd/ffffff?text=Product+Image+Here" alt="Beauty Product" class="hero-img">
+
+            <div class="urgency">
+                ⚠️ ATTENTION: Only <span style="font-size: 1.2rem;">7 items left</span> in stock!
+                <div class="timer" id="countdown">15:00</div>
+            </div>
+
+            <a href="YOUR_AFFILIATE_LINK" class="cta-btn track-click" data-position="hero">Click Here to Claim Your 50% OFF Now</a>
+        </div>
+    </header>
+
+    <!-- Benefits (Desire) -->
+    <section class="benefits">
+        <div class="container">
+            <h2 style="text-align: center;">Why Is This Product Perfect For You?</h2>
+            <div class="benefit-item">
+                <div class="benefit-icon">✨</div>
+                <div>
+                    <h3>Fast & Guaranteed Results</h3>
+                    <p>A concentrated formula that works from the first use to brighten your skin and give it an instant glow that you and everyone else will notice.</p>
+                </div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-icon">🌿</div>
+                <div>
+                    <h3>100% Natural Ingredients</h3>
+                    <p>Completely free of harmful chemicals. Extracted from natural oils and vitamins, making it completely safe and suitable even for sensitive skin.</p>
+                </div>
+            </div>
+            <div class="benefit-item">
+                <div class="benefit-icon">💧</div>
+                <div>
+                    <h3>Deep Hydration & Anti-Aging</h3>
+                    <p>Packed with Hyaluronic Acid that plumps fine lines, restores elasticity, and keeps your skin deeply moisturized all day long.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials (Social Proof) -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Honestly, I was skeptical at first because I've tried so many expensive products with zero results. But this changed my skin 180 degrees! My dark spots faded significantly after just two weeks. I simply can't live without it now."</p>
+                <div class="reviewer">- Sarah, 28</div>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"The best investment I've ever made for my skin. It feels baby-soft and glowing even without makeup. I highly recommend it to any woman who wants to regain her confidence."</p>
+                <div class="reviewer">- Emily, 34</div>
+            </div>
+            <br>
+            <a href="YOUR_AFFILIATE_LINK" class="cta-btn track-click" data-position="testimonials">I Want These Results! (Order Now)</a>
+        </div>
+    </section>
+
+    <!-- FAQ (Trust & Overcoming Objections) -->
+    <section class="faq">
+        <div class="container">
+            <h2 style="text-align: center;">Frequently Asked Questions</h2>
+            <div class="faq-item">
+                <div class="faq-question">Is it suitable for sensitive skin? <span>+</span></div>
+                <div class="faq-answer">Yes, absolutely! It is dermatologist-tested and made from soothing natural ingredients that won't cause any irritation.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">When will I start seeing results? <span>+</span></div>
+                <div class="faq-answer">Most of our customers notice an instant radiant glow within the first week. Full, transformational results usually appear within 14 to 30 days of consistent use.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">How does the ordering process work? <span>+</span></div>
+                <div class="faq-answer">It's very simple. Click the order button, fill in your details on the next page, and your order will be processed and shipped right to your door.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA (Action) -->
+    <section class="hero" style="background: var(--bg-light); border-bottom: none; border-top: 3px solid var(--primary);">
+        <div class="container">
+            <h2>Last Chance to Grab the Offer!</h2>
+            <p>Don't miss the chance to finally say goodbye to your skin problems. The current <strong>50% OFF</strong> offer is exclusively for visitors of this page and will expire very soon.</p>
+            <a href="YOUR_AFFILIATE_LINK" class="cta-btn track-click" data-position="footer">Click Here to Secure Your Bottle Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Disclaimer: Results may vary from person to person. This site is for affiliate marketing purposes.</p>
+            <p><a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a> | <a href="#">Contact Us</a></p>
+            <p>&copy; 2026 All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // 1. Countdown Timer Logic (15 Minutes)
+        let timeInSecs = 15 * 60;
+        let timerElement = document.getElementById("countdown");
+
+        function updateTimer() {
+            let minutes = Math.floor(timeInSecs / 60);
+            let seconds = timeInSecs % 60;
+            
+            if (seconds < 10) seconds = "0" + seconds;
+            if (minutes < 10) minutes = "0" + minutes;
+            
+            timerElement.innerHTML = minutes + ":" + seconds;
+            
+            if (timeInSecs > 0) {
+                timeInSecs--;
+            } else {
+                // Reset timer to maintain urgency (Common in CPA landing pages)
+                timeInSecs = 15 * 60; 
+            }
+        }
+        setInterval(updateTimer, 1000);
+        updateTimer();
+
+        // 2. FAQ Accordion Logic
+        const faqQuestions = document.querySelectorAll(".faq-question");
+        faqQuestions.forEach(question => {
+            question.addEventListener("click", () => {
+                const answer = question.nextElementSibling;
+                const span = question.querySelector("span");
+                
+                if (answer.style.display === "block") {
+                    answer.style.display = "none";
+                    span.textContent = "+";
+                } else {
+                    // Hide other open answers
+                    document.querySelectorAll('.faq-answer').forEach(ans => ans.style.display = 'none');
+                    document.querySelectorAll('.faq-question span').forEach(s => s.textContent = '+');
+                    
+                    answer.style.display = "block";
+                    span.textContent = "-";
+                }
+            });
+        });
+
+        // 3. Simple Click Tracking for CPA Conversion
+        const ctaButtons = document.querySelectorAll(".track-click");
+        ctaButtons.forEach(button => {
+            button.addEventListener("click", function(e) {
+                const position = this.getAttribute("data-position");
+                console.log(`CTA Button Clicked from section: ${position}`);
+                
+                // Example for Facebook Pixel Event (Uncomment if using FB Pixel)
+                // if(typeof fbq === 'function') { fbq('track', 'InitiateCheckout'); }
+            });
+        });
+    </script>
+</body>
+</html>
